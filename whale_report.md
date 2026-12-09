@@ -1,4 +1,4 @@
-# Whale & Momentum Scanner (2026-12-09 23:43 UTC)
+# Whale & Momentum Scanner (2026-12-09 23:49 UTC)
 
 *Disclaimer: Not financial advice. Data from CoinGecko.*
 
@@ -27,21 +27,21 @@ _No significant volume anomalies in the top 100._
 ## 🚀 Top Momentum Coins (7d)
 | # | Coin | Price | 7d Change | Vol/MCap |
 |---|------|-------|-----------|----------|
-| 1 | Pieverse (PIEVERSE) | $4.2900 | 46.9% | 0.0206 |
-| 2 | Algorand (ALGO) | $0.0942 | 18.0% | 0.1240 |
-| 3 | Pepe (PEPE) | $0.0000 | 7.0% | 0.1966 |
-| 4 | Beldex (BDX) | $0.0671 | 6.9% | 0.0147 |
-| 5 | Tether Gold (XAUT) | $3813.2200 | 4.3% | 0.0706 |
-| 6 | PAX Gold (PAXG) | $3809.5600 | 4.2% | 0.0921 |
-| 7 | Venice Token (VVV) | $24.6500 | 3.8% | 0.0323 |
-| 8 | 币安人生 (BinanceLife) (币安人生) | $0.4863 | 3.2% | 0.0077 |
-| 9 | Pi Network (PI) | $0.0493 | 1.9% | 0.0050 |
-| 10 | Kaspa (KAS) | $0.0260 | 1.5% | 0.0150 |
+| 1 | Pieverse (PIEVERSE) | $4.2800 | 46.9% | 0.0205 |
+| 2 | Algorand (ALGO) | $0.0943 | 18.0% | 0.1238 |
+| 3 | Pepe (PEPE) | $0.0000 | 7.0% | 0.1959 |
+| 4 | Beldex (BDX) | $0.0674 | 6.9% | 0.0147 |
+| 5 | Tether Gold (XAUT) | $3815.8800 | 4.3% | 0.0704 |
+| 6 | PAX Gold (PAXG) | $3812.5300 | 4.2% | 0.1001 |
+| 7 | Venice Token (VVV) | $24.7300 | 3.8% | 0.0287 |
+| 8 | 币安人生 (BinanceLife) (币安人生) | $0.4873 | 3.2% | 0.0077 |
+| 9 | Pi Network (PI) | $0.0493 | 1.9% | 0.0049 |
+| 10 | Kaspa (KAS) | $0.0260 | 1.5% | 0.0149 |
 | 11 | Spiko Amundi Overnight Swap Fund (EUR) (EURSAFO) | $1.1100 | 0.6% | 0.0000 |
 | 12 | Spiko EU T-Bills Money Market Fund (EUTBL) | $1.1600 | 0.5% | 0.0000 |
-| 13 | EURC (EURC) | $1.0890 | 0.5% | 0.0870 |
-| 14 | Stellar (XLM) | $0.1230 | 0.4% | 0.0217 |
-| 15 | Open USD (OUSD) | $1.0000 | 0.2% | 0.0036 |
+| 13 | EURC (EURC) | $1.0900 | 0.5% | 0.0888 |
+| 14 | Stellar (XLM) | $0.1231 | 0.4% | 0.0216 |
+| 15 | Open USD (OUSD) | $0.9997 | 0.2% | 0.0034 |
 
 ## 💎 Coins That Doubled (Last 21 Days)
 _No coins from the top 100 have doubled in the last 3 weeks._
