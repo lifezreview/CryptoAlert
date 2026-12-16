@@ -1,4 +1,4 @@
-# Whale & Momentum Scanner (2026-12-16 03:57 UTC)
+# Whale & Momentum Scanner (2026-12-16 04:01 UTC)
 
 *Disclaimer: Not financial advice. Data from CoinGecko.*
 
@@ -27,21 +27,21 @@ _No significant volume anomalies in the top 100._
 ## 🚀 Top Momentum Coins (7d)
 | # | Coin | Price | 7d Change | Vol/MCap |
 |---|------|-------|-----------|----------|
-| 1 | Bitway (BTW) | $3.3600 | 75.9% | 0.0040 |
-| 2 | Litecoin (LTC) | $41.7200 | 21.4% | 0.0989 |
-| 3 | Pearl (PEARL) | $1.6200 | 19.7% | 0.0205 |
-| 4 | Lighter (LIT) | $2.1800 | 17.7% | 0.0815 |
-| 5 | Provenance Blockchain (HASH) | $0.0065 | 11.2% | 0.0001 |
-| 6 | Canton (CC) | $0.0736 | 9.8% | 0.0044 |
-| 7 | Pi Network (PI) | $0.0530 | 9.6% | 0.0096 |
-| 8 | Morpho (MORPHO) | $1.3400 | 8.3% | 0.0170 |
-| 9 | JUST (JST) | $0.1582 | 7.2% | 0.0184 |
-| 10 | Polkadot (DOT) | $0.5466 | 5.5% | 0.0839 |
-| 11 | Pieverse (PIEVERSE) | $4.4000 | 5.2% | 0.0121 |
-| 12 | Hyperliquid (HYPE) | $63.2100 | 4.7% | 0.0707 |
-| 13 | LEO Token (LEO) | $9.5200 | 4.4% | 0.0001 |
-| 14 | TRON (TRX) | $0.2804 | 3.9% | 0.0156 |
-| 15 | Monero (XMR) | $356.5600 | 3.8% | 0.0076 |
+| 1 | Bitway (BTW) | $3.3900 | 65.6% | 0.0040 |
+| 2 | Litecoin (LTC) | $41.9200 | 21.7% | 0.0990 |
+| 3 | Lighter (LIT) | $2.1800 | 21.0% | 0.0827 |
+| 4 | Pearl (PEARL) | $1.6200 | 20.7% | 0.0202 |
+| 5 | Pi Network (PI) | $0.0531 | 11.5% | 0.0097 |
+| 6 | Morpho (MORPHO) | $1.3400 | 11.4% | 0.0171 |
+| 7 | Provenance Blockchain (HASH) | $0.0065 | 10.6% | 0.0001 |
+| 8 | Canton (CC) | $0.0736 | 9.6% | 0.0044 |
+| 9 | Hyperliquid (HYPE) | $63.2200 | 8.1% | 0.0708 |
+| 10 | JUST (JST) | $0.1583 | 7.9% | 0.0184 |
+| 11 | Venice Token (VVV) | $24.1200 | 7.1% | 0.0379 |
+| 12 | Pieverse (PIEVERSE) | $4.4000 | 6.1% | 0.0121 |
+| 13 | Polkadot (DOT) | $0.5462 | 5.8% | 0.0838 |
+| 14 | Algorand (ALGO) | $0.0990 | 5.0% | 0.1336 |
+| 15 | PancakeSwap (CAKE) | $1.3700 | 4.8% | 0.0722 |
 
 ## 💎 Coins That Doubled (Last 21 Days)
 _No coins from the top 100 have doubled in the last 3 weeks._
