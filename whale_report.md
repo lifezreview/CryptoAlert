@@ -1,25 +1,25 @@
-# Whale & Momentum Scanner (2026-12-18 15:31 UTC)
+# Whale & Momentum Scanner (2026-12-19 14:43 UTC)
 
 *Disclaimer: Not financial advice. Data from CoinGecko.*
 
 ## 🔍 Trending Coins (Search & Interest Surge)
 | Coin | Symbol | Market Cap Rank | Trending Score |
 |------|--------|-----------------|----------------|
-| AntSeed | ANTS | 924 | 0.0 |
-| Hyperliquid | HYPE | 10 | 1.0 |
-| Monad | MON | 133 | 2.0 |
-| Bittensor | TAO | 41 | 3.0 |
-| Bitcoin | BTC | 1 | 4.0 |
-| Pi Network | PI | 83 | 5.0 |
-| Zcash | ZEC | 11 | 6.0 |
-| Ethereum | ETH | 2 | 7.0 |
-| Monero | XMR | 15 | 8.0 |
-| MultiversX | EGLD | 271 | 9.0 |
-| EigenCloud (prev. EigenLayer) | EIGEN | 270 | 10.0 |
-| Chainlink | LINK | 16 | 11.0 |
-| Pump.fun | PUMP | 68 | 12.0 |
-| Initia | INIT | 344 | 13.0 |
-| Derive | DRV | 103 | 14.0 |
+| NATIX Network | NATIX | 824 | 0.0 |
+| Bitcoin | BTC | 1 | 1.0 |
+| Starknet | STRK | 109 | 2.0 |
+| Bitway | BTW | 31 | 3.0 |
+| Sui | SUI | 32 | 4.0 |
+| Aero | AERO | 117 | 5.0 |
+| AntSeed | ANTS | 854 | 6.0 |
+| Bittensor | TAO | 40 | 7.0 |
+| Pepe | PEPE | 46 | 8.0 |
+| GALA | GALA | 361 | 9.0 |
+| Kinetiq | KNTQ | 263 | 10.0 |
+| EigenCloud (prev. EigenLayer) | EIGEN | 253 | 11.0 |
+| Backpack | BP | 169 | 12.0 |
+| Jupiter | JUP | 80 | 13.0 |
+| Laqira Protocol | LQR | 992 | 14.0 |
 
 ## 📊 Abnormal Volume (Potential Whale Activity)
 _No significant volume anomalies in the top 100._
@@ -27,21 +27,21 @@ _No significant volume anomalies in the top 100._
 ## 🚀 Top Momentum Coins (7d)
 | # | Coin | Price | 7d Change | Vol/MCap |
 |---|------|-------|-----------|----------|
-| 1 | Lighter (LIT) | $2.4500 | 27.3% | 0.0485 |
-| 2 | Venice Token (VVV) | $27.3400 | 24.4% | 0.0297 |
-| 3 | Ethena (ENA) | $0.1135 | 19.0% | 0.1793 |
-| 4 | Sky (SKY) | $0.0467 | 16.0% | 0.0239 |
-| 5 | Pump.fun (PUMP) | $0.0026 | 13.7% | 0.0774 |
-| 6 | Morpho (MORPHO) | $1.4700 | 13.7% | 0.0096 |
-| 7 | Worldcoin (WLD) | $0.2203 | 11.5% | 0.2543 |
-| 8 | Bittensor (TAO) | $159.5000 | 11.0% | 0.0460 |
-| 9 | JUST (JST) | $0.1611 | 10.2% | 0.0110 |
-| 10 | Arbitrum (ARB) | $0.1060 | 9.7% | 0.1265 |
-| 11 | Litecoin (LTC) | $40.7800 | 9.1% | 0.0659 |
-| 12 | Monero (XMR) | $357.4400 | 8.8% | 0.0071 |
-| 13 | Hyperliquid (HYPE) | $64.3200 | 8.6% | 0.0500 |
-| 14 | Uniswap (UNI) | $4.0900 | 8.1% | 0.0674 |
-| 15 | Chainlink (LINK) | $7.6900 | 8.0% | 0.0294 |
+| 1 | Lighter (LIT) | $2.5700 | 34.8% | 0.0659 |
+| 2 | Morpho (MORPHO) | $1.6900 | 32.2% | 0.0213 |
+| 3 | Venice Token (VVV) | $28.3700 | 27.6% | 0.0296 |
+| 4 | Worldcoin (WLD) | $0.2568 | 27.4% | 0.2469 |
+| 5 | Ethena (ENA) | $0.1249 | 26.3% | 0.1525 |
+| 6 | Pump.fun (PUMP) | $0.0029 | 23.7% | 0.0789 |
+| 7 | Bittensor (TAO) | $178.3800 | 23.1% | 0.0621 |
+| 8 | Sky (SKY) | $0.0489 | 20.3% | 0.0150 |
+| 9 | Uniswap (UNI) | $4.4700 | 18.7% | 0.1166 |
+| 10 | Pepe (PEPE) | $0.0000 | 16.1% | 0.2198 |
+| 11 | LayerZero (ZRO) | $0.7290 | 14.4% | 0.0736 |
+| 12 | Arbitrum (ARB) | $0.1096 | 12.4% | 0.1221 |
+| 13 | Canton (CC) | $0.0781 | 11.7% | 0.0024 |
+| 14 | Monero (XMR) | $373.7200 | 11.6% | 0.0069 |
+| 15 | Litecoin (LTC) | $42.8700 | 11.3% | 0.0686 |
 
 ## 💎 Coins That Doubled (Last 21 Days)
 _No coins from the top 100 have doubled in the last 3 weeks._
