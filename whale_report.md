@@ -1,25 +1,25 @@
-# Whale & Momentum Scanner (2026-12-20 14:59 UTC)
+# Whale & Momentum Scanner (2026-12-21 18:14 UTC)
 
 *Disclaimer: Not financial advice. Data from CoinGecko.*
 
 ## 🔍 Trending Coins (Search & Interest Surge)
 | Coin | Symbol | Market Cap Rank | Trending Score |
 |------|--------|-----------------|----------------|
-| NATIX Network | NATIX | 901 | 0.0 |
-| SkyAI | SKYAI | 206 | 1.0 |
-| Venice Token | VVV | 50 | 2.0 |
-| Bitcoin | BTC | 1 | 3.0 |
-| Starknet | STRK | 101 | 4.0 |
-| Lighter | LIT | 82 | 5.0 |
-| Solana | SOL | 7 | 6.0 |
-| NEAR Protocol | NEAR | 25 | 7.0 |
-| Backpack | BP | 168 | 8.0 |
-| GALA | GALA | 377 | 9.0 |
-| Chainlink | LINK | 16 | 10.0 |
-| Collector Crypt | CARDS | 181 | 11.0 |
-| Ethereum | ETH | 2 | 12.0 |
-| Ondo | ONDO | 65 | 13.0 |
-| Zcash | ZEC | 11 | 14.0 |
+| Ondo | ONDO | 73 | 0.0 |
+| Bitcoin | BTC | 1 | 1.0 |
+| HOME | HOME | 476 | 2.0 |
+| Pons | PONS | 233 | 3.0 |
+| Uniswap | UNI | 28 | 4.0 |
+| Venice Token | VVV | 52 | 5.0 |
+| Chainlink | LINK | 16 | 6.0 |
+| Zcash | ZEC | 11 | 7.0 |
+| Sui | SUI | 35 | 8.0 |
+| Solana | SOL | 7 | 9.0 |
+| Bitway | BTW | 61 | 10.0 |
+| Artificial Superintelligence Alliance | FET | 151 | 11.0 |
+| POL (ex-MATIC) | POL | 84 | 12.0 |
+| Lighter | LIT | 83 | 13.0 |
+| Pump.fun | PUMP | 66 | 14.0 |
 
 ## 📊 Abnormal Volume (Potential Whale Activity)
 _No significant volume anomalies in the top 100._
@@ -27,21 +27,21 @@ _No significant volume anomalies in the top 100._
 ## 🚀 Top Momentum Coins (7d)
 | # | Coin | Price | 7d Change | Vol/MCap |
 |---|------|-------|-----------|----------|
-| 1 | Venice Token (VVV) | $31.5300 | 37.9% | 0.0329 |
-| 2 | Morpho (MORPHO) | $1.7300 | 34.1% | 0.0199 |
-| 3 | Ethena (ENA) | $0.1261 | 28.9% | 0.2389 |
-| 4 | Lighter (LIT) | $2.5900 | 25.4% | 0.0351 |
-| 5 | Worldcoin (WLD) | $0.2500 | 24.5% | 0.1450 |
-| 6 | Pump.fun (PUMP) | $0.0029 | 19.6% | 0.0463 |
-| 7 | Bittensor (TAO) | $171.8800 | 18.0% | 0.0435 |
-| 8 | Arbitrum (ARB) | $0.1140 | 17.1% | 0.1636 |
-| 9 | Uniswap (UNI) | $4.4800 | 17.0% | 0.0803 |
-| 10 | Algorand (ALGO) | $0.1062 | 16.4% | 0.0560 |
-| 11 | Pepe (PEPE) | $0.0000 | 15.0% | 0.1145 |
-| 12 | LayerZero (ZRO) | $0.7065 | 12.6% | 0.0478 |
-| 13 | Chainlink (LINK) | $7.8700 | 11.5% | 0.0182 |
-| 14 | Canton (CC) | $0.0760 | 11.3% | 0.0013 |
-| 15 | Hyperliquid (HYPE) | $65.6400 | 9.9% | 0.0293 |
+| 1 | Venice Token (VVV) | $29.1400 | 30.4% | 0.0349 |
+| 2 | Ethena (ENA) | $0.1208 | 19.6% | 0.1292 |
+| 3 | Morpho (MORPHO) | $1.5900 | 19.1% | 0.0107 |
+| 4 | Lighter (LIT) | $2.4200 | 15.8% | 0.0471 |
+| 5 | Worldcoin (WLD) | $0.2322 | 12.8% | 0.1043 |
+| 6 | Pepe (PEPE) | $0.0000 | 8.4% | 0.0974 |
+| 7 | 币安人生 (BinanceLife) (币安人生) | $0.5091 | 8.2% | 0.0103 |
+| 8 | Uniswap (UNI) | $4.2800 | 8.0% | 0.0693 |
+| 9 | Bittensor (TAO) | $165.8200 | 7.9% | 0.0332 |
+| 10 | Canton (CC) | $0.0762 | 7.8% | 0.0019 |
+| 11 | Monero (XMR) | $367.3800 | 7.7% | 0.0083 |
+| 12 | Pump.fun (PUMP) | $0.0026 | 7.4% | 0.0578 |
+| 13 | Chainlink (LINK) | $7.6500 | 7.2% | 0.0203 |
+| 14 | Sky (SKY) | $0.0459 | 6.8% | 0.0169 |
+| 15 | Midnight (NIGHT) | $0.0387 | 6.5% | 0.0131 |
 
 ## 💎 Coins That Doubled (Last 21 Days)
 _No coins from the top 100 have doubled in the last 3 weeks._
