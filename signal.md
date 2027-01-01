@@ -1,3 +1,3 @@
-# Daily Crypto Signal (2026-12-31 16:48 UTC)
+# Daily Crypto Signal (2027-01-01 16:51 UTC)
 
 **No valid setup today.** Waiting for a liquidity sweep with strong R:R.
